@@ -274,6 +274,11 @@ img {
     color: var(--text-white);
 }
 
+.dual-box ul ul {
+    margin-left: 1.5rem;
+    margin-top: 0.4rem;
+}
+
 .dual-box li {
     margin-bottom: 0.55rem;
     font-size: 0.98rem;
